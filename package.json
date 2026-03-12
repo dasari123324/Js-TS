@@ -1,0 +1,26 @@
+{
+  "name": "jspractise",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Anagrams.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dasari123324/Js-TS.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dasari123324/Js-TS/issues"
+  },
+  "homepage": "https://github.com/dasari123324/Js-TS#readme",
+  "devDependencies": {
+    "@types/node": "^25.4.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
