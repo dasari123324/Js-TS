@@ -1,0 +1,76 @@
+/*Advantages 
+- Type Safety 
+- 
+
+- Arrow function - 
+  var doubleMe = (x:number) => x * 2;
+  here return is implicit and if we want to explicitly return then we can do like this
+  var doubleMe = (x:number) => {
+    return x * 2;
+  }
+
+- INterface - acts like a contract for the class, it defines the structure of the class and the class must implement the interface. It can also be used to define the structure of an object.
+  interface Person {
+    name: string;
+    age: number;
+    greet(): void;
+  }
+
+  class Employee implements Person {
+    name: string;
+    age: number;
+    constructor(name: string, age: number) {
+      this.name = name;
+      this.age = age;
+    }
+    greet() {
+      console.log(`Hello, my name is ${this.name} and I am ${this.age} years old.`);
+    }
+  }
+
+
+- Is it necessary to declare properties again in the class? (Refer Passenger class in ts_classes.ts)
+YES (in this format).
+Because:
+The class properties define the structure of the object
+The constructor parameters are just inputs
+TypeScript does NOT automatically create class properties from constructor parameters (unless you use parameter properties)
+This only means:
+"The constructor expects a parameter of type String."
+It does NOT mean:
+"Create a class property called firstName."
+TypeScript gives a shortcut called parameter properties.
+class Passenger {
+    constructor(public firstName: string,public lastName: string,public frequentFlyerNumber: number) 
+    {
+
+    }
+}
+
+- Inheritance
+Vehicle --- > Car ---> BWM & AUDI 
+    |
+    |                                 DRY Principle - Do Not Repeat Yourself
+    |                                 Re-Usability and IS-A Relationship
+    ---> Bus ---> Volvo & Mercedes  
+
+
+-- Public - can be accessed from anywhere
+-- private - can only be accessed within the class
+-- readonly - can only be assigned once and cannot be changed after that. 
+It can be assigned in the constructor or at the time of declaration.
+-- public readonly - can be accessed from anywhere but can only be assigned once and cannot be changed after that.
+-- Static - can be accessed without creating an instance of the class. 
+It belongs to the class and not to the instance. It can be accessed using the class name. 
+It can be used to create utility functions or to store constants. It can also be used to create a singleton class.
+
+- What is a Singleton Class?
+A Singleton is a design pattern where:
+🔥 Only one instance of a class can be created in the entire application.
+
+
+-- export - It is used to export a class, function, variable or interface from a module so that it can be imported and used in other modules.
+-- export default - It is used to export a single class, function, variable or interface from a module as the default export.
+
+
+*/
